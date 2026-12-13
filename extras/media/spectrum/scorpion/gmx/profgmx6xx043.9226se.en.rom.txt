@@ -1,0 +1,3 @@
+The profgmx6xx043.9226se.en.rom.zip includes a the GMX rom file but with NMI menu messages translated to English
+
+It's a translation done by me (César Hernández Bañó) using AI tools
